@@ -1,0 +1,23 @@
+{
+  "name": "distributed-job-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Industry-style distributed background job processing system built with Node.js.",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:api": "npm --workspace apps/api-gateway run dev",
+    "dev:producer": "npm --workspace apps/job-producer run dev",
+    "dev:worker": "npm --workspace apps/worker-service run dev",
+    "dev:retry": "npm --workspace apps/retry-processor run dev",
+    "dev:dlq": "npm --workspace apps/dlq-inspector run dev",
+    "lint": "npm run lint --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present",
+    "format": "npm run format --workspaces --if-present"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

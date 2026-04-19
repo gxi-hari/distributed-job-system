@@ -1,0 +1,14 @@
+node_modules/
+dist/
+coverage/
+.env
+.env.local
+.DS_Store
+npm-debug.log*
+pnpm-lock.yaml
+package-lock.json
+yarn.lock
+.idea/
+.vscode/
+tmp/
+data/
